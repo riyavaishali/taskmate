@@ -1,0 +1,38 @@
+<div class="row justify-content-center">
+<div class="col-sm-6">
+<form class="row g-3" (ngSubmit)="submitdata()">
+  <div class="col-md-4">
+    <label for="cid" class="form-label">Task Id</label>
+    <input type="text" name="taskid" id="taskid" class="form-control" placeholder="Enter company id" [(ngModel)]="ta.taskid" required>
+  </div>
+
+<div class="col-md-4">
+    <label for="inputEmail4" class="form-label"> Task Title</label>
+    <input type="text" id="title" name="title" class="form-control" placeholder="Enter company sector" [(ngModel)]="ta.title" required>
+  </div>
+  <div class="col-md-4">
+    <label for="inputEmail4" class="form-label">Department</label>
+    <input type="text" id="dept" name="dept" class="form-control" placeholder="Enter task department" [(ngModel)]="ta.dept" required>
+  </div>
+  <div class="col-md-4">
+    <label for="assign_date" class="form-label">Assign date</label>
+    <input type="date" id="assign_date" name="assign_date" class="form-control" placeholder="Enter assign date" [(ngModel)]="ta.assign_date" required>
+  </div>
+  <div class="col-md-6">
+    <label for="due_date" class="form-label">Due Date</label>
+    <input type="date" class="form-control" name="due_date" id="due_date" [(ngModel)]="ta.due_date" required>
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Duration</label>
+    <input type="text" class="form-control" name="duration" id="duration" placeholder="Enter duration of task in months" [(ngModel)]="ta.duration" required>
+  </div>
+  <div class="col-md-6">
+    <label for="headq" class="form-label">Status</label>
+    <input type="text" class="form-control" id="status" [(ngModel)]="ta.duration">
+  </div>
+  <div class="col-12 button-group">
+    <button type="submit" class="btn btn-primary"  >Assign</button>
+  </div>
+</form>
+</div>
+</div>
